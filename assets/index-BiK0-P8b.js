@@ -89,44 +89,7 @@ Rules:
 5. If no opportunities match well, say so honestly and suggest they check back soon as new opportunities are added daily.`;let kr=[],br=null;async function bg(e,n){var r,a,s,l,u,f;if(!yd())throw new Error("Quest AI isn't configured yet. Add your Gemini API key in src/config/firebaseConfig.js.");br||(br=kg+`
 
 Volunteer opportunities database:
-`+n),kr.push({role:"user",parts:[{text:e}]});const t=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${vg}:generateContent?key=${md}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({system_instruction:{parts:[{text:br}]},contents:kr,generationConfig:{maxOutputTokens:1e3,temperature:.7}})});if(!t.ok){const d=await t.json().catch(()=>({}));throw new Error(((r=d==null?void 0:d.error)==null?void 0:r.message)||`API error ${t.status}`)}const o=((f=(u=(l=(s=(a=(await t.json()).candidates)==null?void 0:a[0])==null?void 0:s.content)==null?void 0:l.parts)==null?void 0:u[0])==null?void 0:f.text)??"";return kr.push({role:"model",parts:[{text:o}]}),o}const Pg={title:"HandsOn Greater Phoenix",note:null,opportunities:[{name:"Adaptive Cheer (Referral)",description:`Dates: Tuesdays, December 1, 2026-March 2, 2027
-
-Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
-
-	
-6:30pm-7:30pm (Youth)
-
-	
-7:30pm-8:30pm (Adult)
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics cheer competitions. Participants are placed on teams based on age and ability to practice cheer routines for competitions.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Practice the cheer routines with the athletes and help participants who are struggling with the choreography
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is cheer, dance, gymnastics or another related area is preferred
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest to be redirected to our volunteer application.
-
-2026-12-15 | 6:30 PM - 8:30 PM
-
-Location: Mesa, AZ, 85208
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fhoWtMAI",date:"2026-12-15"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+`+n),kr.push({role:"user",parts:[{text:e}]});const t=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${vg}:generateContent?key=${md}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({system_instruction:{parts:[{text:br}]},contents:kr,generationConfig:{maxOutputTokens:1e3,temperature:.7}})});if(!t.ok){const d=await t.json().catch(()=>({}));throw new Error(((r=d==null?void 0:d.error)==null?void 0:r.message)||`API error ${t.status}`)}const o=((f=(u=(l=(s=(a=(await t.json()).candidates)==null?void 0:a[0])==null?void 0:s.content)==null?void 0:l.parts)==null?void 0:u[0])==null?void 0:f.text)??"";return kr.push({role:"model",parts:[{text:o}]}),o}const Pg={title:"HandsOn Greater Phoenix",note:null,opportunities:[{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -172,7 +135,41 @@ Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0C
 
 Location: Phoenix, AZ, 85042
 
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099vpIgMAI",date:"2026-12-16"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
+Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099vpIgMAI",date:"2026-12-16"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2026-12-16 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqhMAA",date:"2026-12-16"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
 
 After 4 years of experience specifically teaching this special group of individuals, we know their attention span, we know what arts materials they are able to safely manipulate and how to keep them moving successfully through a 2 hour program. ( While laughing, smiling, and having FUN!) 
 
@@ -261,41 +258,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBASMA2",date:"2026-12-16"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2026-12-16 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqhMAA",date:"2026-12-16"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBASMA2",date:"2026-12-16"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -558,7 +521,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Phoenix, AZ, 85009
 
-Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00008WxWAEMA3",date:"2026-12-19"},{name:"The People&#39;s Garden (Referral)",description:`Volunteers are one of the most powerful ways Local First Arizona mobilizes communities across the state. By supporting our food access and community initiatives, volunteers help connect residents to fresh, nourishing foods while creating welcoming spaces that celebrate local food and the people who grow, make and share it.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00008WxWAEMA3",date:"2026-12-19"},{name:"The People&#39;s Garden (Referral)",description:`Volunteers are one of the most powerful ways Local First Arizona mobilizes communities across the state. By supporting our food access and community initiatives, volunteers help connect residents to fresh, nourishing foods while creating welcoming spaces that celebrate local food and the people who grow, make and share it.
 
 Dig in at The People’s Garden, a thriving Central Phoenix space uplifting community growers and entrepreneurs while fostering environmental sustainability and connection.
 
@@ -652,25 +615,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fi6LeMAI",date:"2026-12-19"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
-
-Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2026-12-20 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTzyRMAS",date:"2026-12-20"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fi6LeMAI",date:"2026-12-19"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -706,7 +651,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85041
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTwUVMA0",date:"2026-12-20"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTwUVMA0",date:"2026-12-20"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
+
+Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2026-12-20 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 0`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTzyRMAS",date:"2026-12-20"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -722,25 +685,7 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI3MQI",date:"2026-12-21"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
-
-Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2026-12-21 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tURwJMAW",date:"2026-12-21"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI3MQI",date:"2026-12-21"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -758,7 +703,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85029
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tSufrMAC",date:"2026-12-21"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tSufrMAC",date:"2026-12-21"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
+
+Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2026-12-21 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tURwJMAW",date:"2026-12-21"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -827,7 +790,41 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI5MQI",date:"2026-12-23"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI5MQI",date:"2026-12-23"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2026-12-23 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqiMAA",date:"2026-12-23"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
 
 Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
 
@@ -892,41 +889,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBATMA2",date:"2026-12-23"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2026-12-23 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqiMAA",date:"2026-12-23"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBATMA2",date:"2026-12-23"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1016,7 +979,7 @@ Click "Sign Up" below to be redirected to The Salvation Army's volunteer registr
 
 Location: Phoenix, AZ, 85004
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009VfunoMAB",date:"2026-12-25"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
+Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009VfunoMAB",date:"2026-12-25"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
 
 Volunteers will work together on a variety of hands-on projects, including fence repairs, stall cleaning and refreshing, barn organization, and general facility beautification. These improvements help create a safer, more welcoming environment for our horses and the individuals who participate in our therapy programs.
 
@@ -1073,25 +1036,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Goodyear, AZ, 85338
 
-Volunteers still needed: 6`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00008layPtMAI",date:"2026-12-26"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
-
-Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2026-12-27 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTzySMAS",date:"2026-12-27"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 6`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00008layPtMAI",date:"2026-12-26"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -1127,7 +1072,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85041
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTwUWMA0",date:"2026-12-27"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTwUWMA0",date:"2026-12-27"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
+
+Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2026-12-27 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tTzySMAS",date:"2026-12-27"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1143,25 +1106,7 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI8MQI",date:"2026-12-28"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
-
-Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2026-12-28 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tURwKMAW",date:"2026-12-28"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI8MQI",date:"2026-12-28"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -1179,7 +1124,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85029
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tSufsMAC",date:"2026-12-28"},{name:"Chef&#39;s Night Off at HomeBase",description:`Roll up your sleeves and help chop, slice, and dice with love as you prepare and serve dinner for homeless youth and young adults (ages 18-21) at HomeBase Youth Services. You can also help pack lunches that will be distributed throughout the week to homeless youth and young adults. Allow the busy chef to have a nice evening off.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tSufsMAC",date:"2026-12-28"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
+
+Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2026-12-28 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009tURwKMAW",date:"2026-12-28"},{name:"Chef&#39;s Night Off at HomeBase",description:`Roll up your sleeves and help chop, slice, and dice with love as you prepare and serve dinner for homeless youth and young adults (ages 18-21) at HomeBase Youth Services. You can also help pack lunches that will be distributed throughout the week to homeless youth and young adults. Allow the busy chef to have a nice evening off.
 
 Volunteers must wear closed-toe shoes, and long hair should be pulled back.
 
@@ -1260,7 +1223,41 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blIAMQY",date:"2026-12-30"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blIAMQY",date:"2026-12-30"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2026-12-30 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqjMAA",date:"2026-12-30"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
 
 Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
 
@@ -1325,41 +1322,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAUMA2",date:"2026-12-30"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2026-12-30 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqjMAA",date:"2026-12-30"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAUMA2",date:"2026-12-30"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1467,25 +1430,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Glendale, AZ, 85302
 
-Volunteers still needed: 8`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000ACDZEWMQ5",date:"2027-01-02"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
-
-Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-03 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfpEAF",date:"2027-01-03"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 8`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000ACDZEWMQ5",date:"2027-01-02"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -1521,7 +1466,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85041
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnjEAB",date:"2027-01-03"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnjEAB",date:"2027-01-03"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
+
+Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-03 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfpEAF",date:"2027-01-03"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1537,7 +1500,29 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8gEAB",date:"2027-01-04"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8gEAB",date:"2027-01-04"},{name:"Greenway Thrift Store Volunteers",description:`The St. Vincent de Paul thrift stores provide the community with an opportunity to purchase gently used, sometimes new, items at an affordable price - helping about 150,000 customers each year! Profits generated from the stores support SVdP's programs, such as their four charity dining rooms, helping them fulfill their mission.
+
+The 1st and 3rd Mondays of every month are dedicated exclusively to volunteers at the Thrift Stores. These are fun, team-oriented days with music, food, and a great atmosphere!
+
+ 
+
+Volunteers come together to help replenish the store, restock merchandise, tidy up the sales floor, tag new items, organize donations, and get everything ready for the shoppers.
+
+It's a great opportunity to roll up your sleeves, meet new people, and make a difference while having fun!
+
+Please Note: Volunteers serving court-ordered volunteer hours must register directly through St. Vincent de Paul and attend a virtual orientation before being scheduled to volunteer.
+
+The minimum age for this volunteer opportunity is 9 if accompanied by a parent of guardian. Volunteers ages 16 and 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
+
+Upon clicking sign up, you will be directed to St. Vincent de Paul's online registration. To facilitate the check in process, please create an account and register for this shift with St. Vincent de Paul. Select HandsOn Greater Phoenix from the dropdown as your organization.
+
+This project is led by the staff at St. Vincent de Paul.
+
+2027-01-04 | 12:00 PM - 2:00 PM
+
+Location: Scottsdale, AZ, 85254
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000QFs1REAT",date:"2027-01-04"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -1573,29 +1558,7 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85029
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0wZEAR",date:"2027-01-04"},{name:"Greenway Thrift Store Volunteer",description:`The St. Vincent de Paul thrift stores provide the community with an opportunity to purchase gently used, sometimes new, items at an affordable price - helping about 150,000 customers each year! Profits generated from the stores support SVdP's programs, such as their four charity dining rooms, helping them fulfill their mission.
-
-The 1st and 3rd Mondays of every month are dedicated exclusively to volunteers at the Thrift Stores. These are fun, team-oriented days with music, food, and a great atmosphere!
-
- 
-
-Volunteers come together to help replenish the store, restock merchandise, tidy up the sales floor, tag new items, organize donations, and get everything ready for the shoppers.
-
-It's a great opportunity to roll up your sleeves, meet new people, and make a difference while having fun!
-
-Please Note: Volunteers serving court-ordered volunteer hours must register directly through St. Vincent de Paul and attend a virtual orientation before being scheduled to volunteer.
-
-The minimum age for this volunteer opportunity is 9 if accompanied by a parent of guardian. Volunteers ages 16 and 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
-
-Upon clicking sign up, you will be directed to St. Vincent de Paul's online registration. To facilitate the check in process, please create an account and register for this shift with St. Vincent de Paul. Select HandsOn Greater Phoenix from the dropdown as your organization.
-
-This project is led by the staff at St. Vincent de Paul.
-
-2027-01-04 | 12:00 PM - 2:00 PM
-
-Location: Scottsdale, AZ, 85254
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000QFs1REAT",date:"2027-01-04"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0wZEAR",date:"2027-01-04"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1674,7 +1637,41 @@ The minimum age for this project is 18 (adults only).
 
 Location: Phoenix, AZ, 85034
 
-Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2GLF9MQO",date:"2027-01-06"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2GLF9MQO",date:"2027-01-06"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2027-01-06 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqkMAA",date:"2027-01-06"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
 
 Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
 
@@ -1739,41 +1736,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAVMA2",date:"2027-01-06"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2027-01-06 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqkMAA",date:"2027-01-06"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAVMA2",date:"2027-01-06"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1968,25 +1931,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Phoenix, AZ, 85009
 
-Volunteers still needed: 15`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2HDc6MQG",date:"2027-01-09"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
-
-Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-10 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfqEAF",date:"2027-01-10"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 15`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2HDc6MQG",date:"2027-01-09"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -2022,7 +1967,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85041
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnkEAB",date:"2027-01-10"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnkEAB",date:"2027-01-10"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
+
+Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-10 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfqEAF",date:"2027-01-10"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -2038,25 +2001,7 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8lEAB",date:"2027-01-11"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
-
-Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-11 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ot9uUEAR",date:"2027-01-11"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8lEAB",date:"2027-01-11"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -2074,7 +2019,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85029
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0waEAB",date:"2027-01-11"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0waEAB",date:"2027-01-11"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
+
+Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-11 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ot9uUEAR",date:"2027-01-11"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -2157,7 +2120,41 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Phoenix, AZ, 85043
 
-Volunteers still needed: 7`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000NcThyEAF",date:"2027-01-13"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+Volunteers still needed: 6`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000NcThyEAF",date:"2027-01-13"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2027-01-13 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqlMAA",date:"2027-01-13"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
 
 Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
 
@@ -2222,41 +2219,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAWMA2",date:"2027-01-13"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2027-01-13 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqlMAA",date:"2027-01-13"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAWMA2",date:"2027-01-13"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -2489,25 +2452,7 @@ By signing up for volunteer opportunities and not attending, you may be deprivin
 
 Location: Glendale, AZ, 85302
 
-Volunteers still needed: 48`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000QBu37EAD",date:"2027-01-16"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
-
-Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-17 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfrEAF",date:"2027-01-17"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 48`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000QBu37EAD",date:"2027-01-16"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -2543,7 +2488,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85041
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnlEAB",date:"2027-01-17"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnlEAB",date:"2027-01-17"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
+
+Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-17 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfrEAF",date:"2027-01-17"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -2594,25 +2557,7 @@ By signing up for volunteer opportunities and not attending, you may be deprivin
 
 Location: Mesa, AZ, 85204
 
-Volunteers still needed: 39`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000N7SsSEAV",date:"2027-01-18"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
-
-Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-18 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ot9uVEAR",date:"2027-01-18"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 39`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000N7SsSEAV",date:"2027-01-18"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -2630,7 +2575,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85029
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0wbEAB",date:"2027-01-18"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0wbEAB",date:"2027-01-18"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
+
+Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-18 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ot9uVEAR",date:"2027-01-18"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -2785,7 +2748,41 @@ Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0C
 
 Location: Phoenix, AZ, 85042
 
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099sRzCMAU",date:"2027-01-20"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
+Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099sRzCMAU",date:"2027-01-20"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2027-01-20 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqmMAA",date:"2027-01-20"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
 
 After 4 years of experience specifically teaching this special group of individuals, we know their attention span, we know what arts materials they are able to safely manipulate and how to keep them moving successfully through a 2 hour program. ( While laughing, smiling, and having FUN!) 
 
@@ -2874,41 +2871,7 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAXMA2",date:"2027-01-20"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2027-01-20 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqmMAA",date:"2027-01-20"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAXMA2",date:"2027-01-20"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -3086,25 +3049,7 @@ This project is led by the staff at St. Vincent de Paul. When you sign in, pleas
 
 Location: Phoenix, AZ, 85007
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OvBxOEAV",date:"2027-01-22"},{name:"January 2027 #TrashTag Cleanup – Tempe Town Lake (Referral)",description:`Join Keep Tempe Beautiful on Saturday, January 23rd to clean up Tempe Town Lake! We'll pick up trash and litter.
-
-We will be in the area between the Mill Ave bridges, right next to North Shore Beach at Tempe Town Lake (Tempe, AZ 85288).
-
-Click express interest below to be redirected to our SIGN UP.
-
-1-hour shifts, 3 in total: 8–9am, 9–10am and 10–11am. Sign up for one session or several. Your time slot will start and end on time; we won't ask you to stay longer.
-
-Bring water, sunscreen, a hat and gloves.
-
-There is no minimum age to participate, and we will have staff on-site to sign any documents for community service requirements.
-
-We're also looking for Day Chairs to help run the event: setup and teardown, sign-in and sign-out, the raffle, the parking lot, sorting trash from recyclables, photos and video, and more. Day Chairs get public recognition in our post-event summaries.
-
-2027-01-23 | 8:00 AM - 11:00 AM
-
-Location: Tempe, AZ, 85281
-
-Volunteers still needed: 10`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A7QyYsMQK",date:"2027-01-23"},{name:"Rise and Dine at HomeBase",description:`Start your morning off right by providing a warm, wholesome breakfast for homeless youth and young adults (ages 18-24) at HomeBase Youth Services. Serve up pancakes, bacon, eggs and toast with a smile, while giving the residents energy to start their day off right!
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OvBxOEAV",date:"2027-01-22"},{name:"Rise and Dine at HomeBase",description:`Start your morning off right by providing a warm, wholesome breakfast for homeless youth and young adults (ages 18-24) at HomeBase Youth Services. Serve up pancakes, bacon, eggs and toast with a smile, while giving the residents energy to start their day off right!
 
 Volunteers must wear closed-toe shoes, and long hair must be pulled back.
 
@@ -3132,7 +3077,25 @@ The map below shows the best way to enter the garden off River Dr.
 
 Location: Tempe, AZ, 85281
 
-Volunteers still needed: 9`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnB6OEAV",date:"2027-01-23"},{name:"Thrift Shop Assistants at Hope&#39;s Closet",description:`Hope's Closet is New Life Center's social enterprise thrift store, open to both the organization's emergency shelter residents and the local community. Join us at Hope's Closet to collect and sort through clothing donations, move items to the sales floor, and organize clothing racks.
+Volunteers still needed: 9`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnB6OEAV",date:"2027-01-23"},{name:"January 2027 #TrashTag Cleanup – Tempe Town Lake (Referral)",description:`Join Keep Tempe Beautiful on Saturday, January 23rd to clean up Tempe Town Lake! We'll pick up trash and litter.
+
+We will be in the area between the Mill Ave bridges, right next to North Shore Beach at Tempe Town Lake (Tempe, AZ 85288).
+
+Click express interest below to be redirected to our SIGN UP.
+
+1-hour shifts, 3 in total: 8–9am, 9–10am and 10–11am. Sign up for one session or several. Your time slot will start and end on time; we won't ask you to stay longer.
+
+Bring water, sunscreen, a hat and gloves.
+
+There is no minimum age to participate, and we will have staff on-site to sign any documents for community service requirements.
+
+We're also looking for Day Chairs to help run the event: setup and teardown, sign-in and sign-out, the raffle, the parking lot, sorting trash from recyclables, photos and video, and more. Day Chairs get public recognition in our post-event summaries.
+
+2027-01-23 | 8:00 AM - 11:00 AM
+
+Location: Tempe, AZ, 85281
+
+Volunteers still needed: 10`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A7QyYsMQK",date:"2027-01-23"},{name:"Thrift Shop Assistants at Hope&#39;s Closet",description:`Hope's Closet is New Life Center's social enterprise thrift store, open to both the organization's emergency shelter residents and the local community. Join us at Hope's Closet to collect and sort through clothing donations, move items to the sales floor, and organize clothing racks.
 
 New Life Center's mission is “Helping to eliminate domestic and sexual violence through support services, education, and expertise.” New Life Center provides services to over 1,100 adults and children each year. In addition to a safe place to stay, they provide advocacy, employment services, legal assistance, comprehensive children's services, transportation and outreach services to individual survivors and their families who have experienced domestic violence, sexual abuse, or human trafficking. All proceeds from Hope's Closet go back to our participating families and help to fund shelter operations. 
 
@@ -3154,25 +3117,7 @@ If you would like to register your child/children, please email the opportunity 
 
 Location: Mesa, AZ, 85204
 
-Volunteers still needed: 17`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000KuKkAEAV",date:"2027-01-23"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
-
-Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-24 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfsEAF",date:"2027-01-24"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 17`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000KuKkAEAV",date:"2027-01-23"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -3208,7 +3153,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85041
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnmEAB",date:"2027-01-24"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OsxnmEAB",date:"2027-01-24"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards Roosevelt",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at the Roosevelt Mini Park. Simply check the water temperature & water flow and wipe down the unit!
+
+Do you walk by the mini park every morning? Do you ride your bike down Roosevelt Row once a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleaning. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-24 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OnVfsEAF",date:"2027-01-24"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -3224,25 +3187,7 @@ This project is led by the staff at St. Vincent de Paul. When you sign in at the
 
 Location: Phoenix, AZ, 85003
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8vEAB",date:"2027-01-25"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
-
-The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
-
-The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
-
-Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
-
-Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
-
-Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
-
-Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
-
-2027-01-25 | 12:00 PM - 1:00 PM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ot9uWEAR",date:"2027-01-25"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8vEAB",date:"2027-01-25"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards-Cave Creek",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -3260,7 +3205,25 @@ Please note, this is an independent volunteer opportunity. The website will alwa
 
 Location: Phoenix, AZ, 85029
 
-Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0wcEAB",date:"2027-01-25"},{name:"Chef&#39;s Night Off at HomeBase",description:`Roll up your sleeves and help chop, slice, and dice with love as you prepare and serve dinner for homeless youth and young adults (ages 18-21) at HomeBase Youth Services. You can also help pack lunches that will be distributed throughout the week to homeless youth and young adults. Allow the busy chef to have a nice evening off.
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Oq0wcEAB",date:"2027-01-25"},{name:"Pick Your Time -10-Minute Opportunity! Chilled Water Station Stewards-Grant Park",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+
+The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
+
+The success of these chilled drinking water stations depends on public use- which means keeping them clean and inviting! Take 10 minutes, 1-2 times during the week you sign-up for, to help monitor and clean the drinking station at Grant Park. Simply check the water temperature & water flow and wipe down the units!
+
+Do you live close to Grant Park? Do you walk your dog or ride your bike there once or twice a week? This quick and easy volunteer opportunity is flexible, so you can choose any day/time during the week you sign up for to stop by and conduct the cleanings. Cleaning supplies are located on site. Further instructions will be provided in your confirmation email.
+
+Volunteers must be 16 years or older to sign up. All volunteers must email a signed waiver of liability linked here to benjamin.obrien@phoenix.gov prior to conducting the cleaning. The youth permission slip must also be completed for each youth even if they will be accompanied by an adult.
+
+Be a part of an innovative and sustainable project that provides cool drinking water for Phonecians while reducing the use of plastic water bottles! Sign Up to adopt a week today!
+
+Please note, this is an independent volunteer opportunity. The website will always reflect that one of two slots is filled. Please disregard this. If one spot is remaining, then we still need a volunteer to visit the water station 1-2 times that week. You will not work with another volunteer or meet anyone else on site.
+
+2027-01-25 | 12:00 PM - 1:00 PM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ot9uWEAR",date:"2027-01-25"},{name:"Chef&#39;s Night Off at HomeBase",description:`Roll up your sleeves and help chop, slice, and dice with love as you prepare and serve dinner for homeless youth and young adults (ages 18-21) at HomeBase Youth Services. You can also help pack lunches that will be distributed throughout the week to homeless youth and young adults. Allow the busy chef to have a nice evening off.
 
 Volunteers must wear closed-toe shoes, and long hair should be pulled back.
 
@@ -3325,7 +3288,122 @@ Please click express interest to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fhoWzMAI",date:"2027-01-26"}]},Sg={title:"City of Flagstaff",note:null,opportunities:[{name:"Open Spaces Commission meeting field trip!",description:`This is a regularly-scheduled Open Spaces Commission meeting, to which the public is invited. Click "Volunteer" if you're a Commissioner, or click on "Sign Up" if you'd like to participate. For more information and for a link to the agenda, visit https://www.flagstaff.az.gov/3327/Open-Spaces-Commission. This meeting is a field visit, and we'll meet at Buffalo Park (by the buffalo statue) and hike the McMillan Mesa Loop Trail to see the new interpretive signs there! Commissioners will have the option to get a ride back in a City vehicle, others may join that shuttle if there is room.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fhoWzMAI",date:"2027-01-26"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+
+There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
+
+Please Note: Volunteers serving court-ordered volunteer hours must register directly through St. Vincent de Paul and attend a virtual orientation before being scheduled to volunteer.
+
+The minimum age for this volunteer opportunity is 9 with a parent or guardian. All volunteers under the age of 14 must be accompanied by a parent/guardian. Volunteers ages 14 through 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
+
+If you would like to register your child, please email the opportunity coordinator listed below and ask to reserve a guest slot. Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
+
+This project is led by the staff at St. Vincent de Paul. When you sign in at the Main Campus, please mark that you are volunteering with HandsOn Greater Phoenix.
+
+2027-01-27 | 6:30 AM - 9:00 AM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8xEAB",date:"2027-01-27"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
+
+	
+Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on specific basketball skills
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Please click express interest below to be redirected to our volunteer application.
+
+2027-01-27 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqnMAA",date:"2027-01-27"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+
+Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
+
+	
+6pm-7pm (Ages 6-11)
+
+	
+7pm-8pm (Ages 12-15)
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in groups to practice various basketball skills and play basketball games.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches or independently coach a group on a specific basketball skill
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting: 1-4
+
+Additional committed volunteer option- Unified Partner:
+
+ 
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions and play with non-disabled peers. Participants practice various basketball drills and play basketball games with teammates. Beginning in February, teams will play games with other cities instead of practice. Games are typically held on Monday or Wednesday nights in either Tempe or Chandler.
+
+Job Description:
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Attend and participate in basketball practices
+
+	
+Learn rules of a Unified Partner in Special Olympics basketball games
+
+	
+Play in local and Special Olympics competitions/games
+
+	
+Prior experience in playing basketball and knowledge of general basketball rules is required
+
+Volunteer Number Requesting: 1-4
+
+Please express interest below to be redirected to our volunteer application.
+
+2027-01-27 | 6:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85208
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAYMA2",date:"2027-01-27"}]},Sg={title:"City of Flagstaff",note:null,opportunities:[{name:"Open Spaces Commission meeting field trip!",description:`This is a regularly-scheduled Open Spaces Commission meeting, to which the public is invited. Click "Volunteer" if you're a Commissioner, or click on "Sign Up" if you'd like to participate. For more information and for a link to the agenda, visit https://www.flagstaff.az.gov/3327/Open-Spaces-Commission. This meeting is a field visit, and we'll meet at Buffalo Park (by the buffalo statue) and hike the McMillan Mesa Loop Trail to see the new interpretive signs there! Commissioners will have the option to get a ride back in a City vehicle, others may join that shuttle if there is room.
 
 2026-12-16 | 4:00 PM - 6:00 PM
 
