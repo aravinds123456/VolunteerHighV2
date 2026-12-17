@@ -101,175 +101,6 @@ If you would like to register your child, please email the opportunity coordinat
 
 This project is led by the staff at St. Vincent de Paul. When you sign in at the Main Campus, please mark that you are volunteering with HandsOn Greater Phoenix.
 
-2026-12-16 | 6:30 AM - 9:00 AM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2blI0MQI",date:"2026-12-16"},{name:"HeARTsy (Phoenix) Art Class Volunteer-Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
-
-After 6 years of experience specifically teaching this special group of individuals, we know their attention span, we know what arts materials they are able to safely manipulate and how to keep them moving successfully through a 2 hour program. ( While laughing, smiling, and having FUN!) 
-
-As a volunteer in the classroom we sometimes have a student who would benefit from one on one assistance. No arts experience is necessary, just patience, kindness and a smile.
-
-These students have a variety of intellectual, physical and mental disabilities. They sometimes find it hard to fit into a typical public group arts class and therefore need a special program, such as this, which is catered to their special style of learning. You will be AMAZED at what they create! 
-
-We are looking for (5) volunteers MAXIMUM to help us in class. Verifying by email is mandatory to confirm your enrollment for this class. Let's meet outside in the parking lot or at the front door 15 minutes early ( I often could use a helping hand carrying materials inside.) Please wait there until we arrive as we are often coming from other classes/locations and timing is a bit flexible within 10-15 minutes. 
-
-The minimum age for this volunteer opportunity is 16 with a parent/guardian. Please let us know if you plan to bring a child under the age of 18.
-
-This is a casual, relaxed atmosphere. Please wear comfortable close-toed shoes, and feel free to wear jeans and a solid black T-shirt so the students know who Heartsy helpers are. (Please no shirts with words on them as they are distracting to this population) 
-
-If you have questions, please email Tina Ferguson @ Tina@beHeARTsy.com
-
-Please note: We are generally not reachable the day of class, during class time or in transit to classes. Questions or comments must be emailed or texted to Tina 24 hours in advance. Pleasr respect our prep time.
-
-Thank you so much for your support! Your assistance in our classes or at 3rd Monday art material preparation day has been absolutely key to our success as a volunteer based NonProfit 501.c3 organization.
-
-2026-12-16 | 9:45 AM - 11:45 AM
-
-Location: Phoenix, AZ, 85042
-
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009A3oluMAB",date:"2026-12-16"},{name:"HeARTsy (Phoenix) Art Class Volunteer - Senior Citizens (Referral)",description:`-
-
-2026-12-16 | 12:00 PM - 2:00 PM
-
-Location: Phoenix, AZ, 85042
-
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099vpIgMAI",date:"2026-12-16"},{name:"Adaptive Basketball- Adult (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Eagles Community Center – 828 E Broadway Rd, Mesa, AZ 85204
-
-	
-Volunteer time will depend on team but they either practice between 6pm-7pm or 7pm-8pm
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in teams to practice various basketball skills and play basketball games. Beginning end of January, teams will play games with other cities instead of practice.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on specific basketball skills
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Please click express interest below to be redirected to our volunteer application.
-
-2026-12-16 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85204
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqhMAA",date:"2026-12-16"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
-
-After 4 years of experience specifically teaching this special group of individuals, we know their attention span, we know what arts materials they are able to safely manipulate and how to keep them moving successfully through a 2 hour program. ( While laughing, smiling, and having FUN!) 
-
-As a volunteer in the classroom we sometimes have a student who would benefit from one on one assistance. No arts experience is necessary, just patience, kindness and a smile.
-
-These students have a variety of intellectual, physical and mental disabilities. They sometimes find it hard to fit into a typical public group arts class and therefore need a special program, such as this, which is catered to their special style of learning. You will be AMAZED at what they create! 
-
-We are looking for (5) volunteers MAXIMUM to help us in class. Verifying by phone is mandatory to confirm your enrollment for this class. Please call Tina upon registration at 651-334-3997. Let's meet outside in the parking lot or at the front door 15 minutes early ( I often could use a helping hand carrying materials inside.) Please wait there until we arrive as we are often coming from other classes/locations and timing is a bit flexible within 10-15 minutes. 
-
-The minimum age for this volunteer opportunity is 16 with a parent/guardian. Please let us know if you plan to bring a child under the age of 18.
-
-This is a casual, relaxed atmosphere. Please wear comfortable close-toed shoes, and feel free to wear jeans and a solid black T-shirt so the students know who Heartsy helpers are. (Please no shirts with words on them as they are distracting to this population) 
-
-If you have questions, please call or email Tina Ferguson @ (651) 334-3997 or Tina@beHeARTsy.com
-
-Please note: We are generally not reachable the day of class, during class time or in transit to classes. Questions or comments must be emailed or texted to Tina 24 hours in advance. Pleasr respect our prep time.
-
-Thank you so much for your support! Your assistance in our classes or at 3rd Monday art material preparation day has been absolutely key to our success as a volunteer based NonProfit 501.c3 organization.
-
-2026-12-16 | 6:00 PM - 8:00 PM
-
-Location: Tempe, AZ, 85281
-
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009A3vaUMAR",date:"2026-12-16"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
-
-Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
-
-	
-6pm-7pm (Ages 6-11)
-
-	
-7pm-8pm (Ages 12-15)
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions. Participants are placed in groups to practice various basketball skills and play basketball games.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Assist coaches or independently coach a group on a specific basketball skill
-
-	
-Be encouraging and cheer on participants while they practice!
-
-	
-Experience is preferred but not required but volunteers must engage in the activity
-
-Volunteer Number Requesting: 1-4
-
-Additional committed volunteer option- Unified Partner:
-
- 
-
-Activity Description:
-
-	
-This program is for individuals with intellectual disabilities to prepare them for Special Olympics basketball competitions and play with non-disabled peers. Participants practice various basketball drills and play basketball games with teammates. Beginning in February, teams will play games with other cities instead of practice. Games are typically held on Monday or Wednesday nights in either Tempe or Chandler.
-
-Job Description:
-
-	
-Assist with set up and clean up 15-30 minutes before and after practice
-
-	
-Attend and participate in basketball practices
-
-	
-Learn rules of a Unified Partner in Special Olympics basketball games
-
-	
-Play in local and Special Olympics competitions/games
-
-	
-Prior experience in playing basketball and knowledge of general basketball rules is required
-
-Volunteer Number Requesting: 1-4
-
-Please express interest below to be redirected to our volunteer application.
-
-2026-12-16 | 6:00 PM - 8:00 PM
-
-Location: Mesa, AZ, 85208
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBASMA2",date:"2026-12-16"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
-
-There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
-
-Please Note: Volunteers serving court-ordered volunteer hours must register directly through St. Vincent de Paul and attend a virtual orientation before being scheduled to volunteer.
-
-The minimum age for this volunteer opportunity is 9 with a parent or guardian. All volunteers under the age of 14 must be accompanied by a parent/guardian. Volunteers ages 14 through 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
-
-If you would like to register your child, please email the opportunity coordinator listed below and ask to reserve a guest slot. Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
-
-This project is led by the staff at St. Vincent de Paul. When you sign in at the Main Campus, please mark that you are volunteering with HandsOn Greater Phoenix.
-
 2026-12-17 | 6:30 AM - 9:00 AM
 
 Location: Phoenix, AZ, 85003
@@ -412,7 +243,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Mesa, AZ, 85210
 
-Volunteers still needed: 9`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009yv3GmMAI",date:"2026-12-18"},{name:"Lunch Service at St. Vincent de Paul- Phoenix Dining Room",description:`Those who are experiencing homelessness and food insecurity do not know where or when their next meal is coming. SVdP’s dining rooms around the Valley are thriving places where these individuals can come not only for a hot, nutritious meal and a smile, but to find supportive wrap-around services such as shelter, clothing, medical attention, and housing services. Volunteers create an experience many of us take for granted, an opportunity to feel welcome and part of a family.
+Volunteers still needed: 8`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009yv3GmMAI",date:"2026-12-18"},{name:"Lunch Service at St. Vincent de Paul- Phoenix Dining Room",description:`Those who are experiencing homelessness and food insecurity do not know where or when their next meal is coming. SVdP’s dining rooms around the Valley are thriving places where these individuals can come not only for a hot, nutritious meal and a smile, but to find supportive wrap-around services such as shelter, clothing, medical attention, and housing services. Volunteers create an experience many of us take for granted, an opportunity to feel welcome and part of a family.
 
 Our dining room volunteers create a warm and welcoming environment and assist with tasks that include, but are not limited to dining room set up, guest greeting, serving, bussing tables, waiting on tables, washing dishes, dining room clean-up, and assisting with the distribution of clothing and supplies to our dining room guests.
 
@@ -588,7 +419,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Phoenix, AZ, 85009
 
-Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00008lVlYHMA0",date:"2026-12-19"},{name:"Game Room Nights (Referral)",description:`Game Room Nights
+Volunteers still needed: 1`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00008lVlYHMA0",date:"2026-12-19"},{name:"Game Room Nights (Referral)",description:`Game Room Nights
 
 Upcoming dates:
 
@@ -979,7 +810,7 @@ Click "Sign Up" below to be redirected to The Salvation Army's volunteer registr
 
 Location: Phoenix, AZ, 85004
 
-Volunteers still needed: 2`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009VfunoMAB",date:"2026-12-25"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
+Volunteers still needed: 0`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009VfunoMAB",date:"2026-12-25"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
 
 Volunteers will work together on a variety of hands-on projects, including fence repairs, stall cleaning and refreshing, barn organization, and general facility beautification. These improvements help create a safer, more welcoming environment for our horses and the individuals who participate in our therapy programs.
 
@@ -3049,7 +2880,17 @@ This project is led by the staff at St. Vincent de Paul. When you sign in, pleas
 
 Location: Phoenix, AZ, 85007
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OvBxOEAV",date:"2027-01-22"},{name:"Rise and Dine at HomeBase",description:`Start your morning off right by providing a warm, wholesome breakfast for homeless youth and young adults (ages 18-24) at HomeBase Youth Services. Serve up pancakes, bacon, eggs and toast with a smile, while giving the residents energy to start their day off right!
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OvBxOEAV",date:"2027-01-22"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
+
+Volunteers will work together on a variety of hands-on projects, including fence repairs, stall cleaning and refreshing, barn organization, and general facility beautification. These improvements help create a safer, more welcoming environment for our horses and the individuals who participate in our therapy programs.
+
+No ranch experience is necessary—whether you’re a seasoned ranch hand or simply eager to help, your time and effort truly make a difference. Connect with nature, meet fellow community members, and be part of something meaningful.
+
+2027-01-23 | 7:00 AM - 10:00 AM
+
+Location: PHOENIX, AZ, AZ, 85042
+
+Volunteers still needed: 50`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000VaESPEA3",date:"2027-01-23"},{name:"Rise and Dine at HomeBase",description:`Start your morning off right by providing a warm, wholesome breakfast for homeless youth and young adults (ages 18-24) at HomeBase Youth Services. Serve up pancakes, bacon, eggs and toast with a smile, while giving the residents energy to start their day off right!
 
 Volunteers must wear closed-toe shoes, and long hair must be pulled back.
 
@@ -3117,7 +2958,7 @@ If you would like to register your child/children, please email the opportunity 
 
 Location: Mesa, AZ, 85204
 
-Volunteers still needed: 17`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000KuKkAEAV",date:"2027-01-23"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
+Volunteers still needed: 16`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000KuKkAEAV",date:"2027-01-23"},{name:"Pick Your Time-10-Minute Opportunity! Chilled Water Station Stewards Desert West",description:`PICK YOUR DAY & TIME! This is a 10-minute, independent, flexible, micro-volunteering opportunity!
 
 The City of Phoenix is on a mission to create a sustainable network of chilled drinking water stations in high-density areas of the City, adapting innovative technologies to respond to rising urban temperatures.
 
@@ -3403,13 +3244,93 @@ Please express interest below to be redirected to our volunteer application.
 
 Location: Mesa, AZ, 85208
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAYMA2",date:"2027-01-27"}]},Sg={title:"City of Flagstaff",note:null,opportunities:[{name:"Open Spaces Commission meeting field trip!",description:`This is a regularly-scheduled Open Spaces Commission meeting, to which the public is invited. Click "Volunteer" if you're a Commissioner, or click on "Sign Up" if you'd like to participate. For more information and for a link to the agenda, visit https://www.flagstaff.az.gov/3327/Open-Spaces-Commission. This meeting is a field visit, and we'll meet at Buffalo Park (by the buffalo statue) and hike the McMillan Mesa Loop Trail to see the new interpretive signs there! Commissioners will have the option to get a ride back in a City vehicle, others may join that shuttle if there is room.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009flBAYMA2",date:"2027-01-27"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
-2026-12-16 | 4:00 PM - 6:00 PM
+There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
-Location: McMillan Mesa Natural Area
+Please Note: Volunteers serving court-ordered volunteer hours must register directly through St. Vincent de Paul and attend a virtual orientation before being scheduled to volunteer.
 
-• ALL Parks, Recreation, Open Space & Events Volunt - Open Spaces Commission meeting (12 spots available)`,date:"2026-12-16",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"The Great Pinecone Drop Clean-Up",description:`Ring in the new year with service! Join fellow volunteers in tidying downtown following the Great Pinecone Drop on New Year’s Eve! All necessary supplies and warm drinks will be provided.
+The minimum age for this volunteer opportunity is 9 with a parent or guardian. All volunteers under the age of 14 must be accompanied by a parent/guardian. Volunteers ages 14 through 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
+
+If you would like to register your child, please email the opportunity coordinator listed below and ask to reserve a guest slot. Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
+
+This project is led by the staff at St. Vincent de Paul. When you sign in at the Main Campus, please mark that you are volunteering with HandsOn Greater Phoenix.
+
+2027-01-28 | 6:30 AM - 9:00 AM
+
+Location: Phoenix, AZ, 85003
+
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8yEAB",date:"2027-01-28"},{name:"BINGO! at Osborn Pointe",description:`Osborn Pointe is a 48-unit supportive housing community designed to serve individuals 55 and over.
+
+Join the residents of Osborn Pointe for a fun game of BINGO! Volunteers will help run the game, read the winning numbers, and hand out prizes. Bring your smile and a positive attitude to set residents up for a wonderful weekend!
+
+Please arrive at least 5 minutes early. The game will begin promptly at 3pm.
+
+The minimum age for this project is 12 with a parent or guardian. All volunteers under the age of 18 must be accompanied by an adult.
+
+2027-01-28 | 3:00 PM - 4:00 PM
+
+Location: Phoenix, AZ, 85012
+
+Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000RJELNEA5",date:"2027-01-28"},{name:"Adaptive Pickleball- Coach/Unified Partner (Referral)",description:`Dates: Thursdays, November 5, 2026 - January 28, 2027 + Tournament on Saturday, January 30, 2027
+
+Location: Mesa Tennis & Pickleball Center - 4125 E McKellips Rd, Mesa, AZ 85215
+
+	
+5pm-6pm (Youth)
+
+	
+6pm-7pm (Adult – Beginner)
+
+	
+7pm-8pm (Adult – Intermediate)
+
+Activity Description:
+
+	
+This program is for individuals with intellectual disabilities to prepare them for Special Olympics pickleball competitions. The youth and adult beginner sessions focus on learning pickleball skills, while the adult intermediate session will mainly focus on game play.
+
+Job Description:
+
+	
+Coach: will be at practices and if available, play as a Unified Partner in the Special Olympics Pickleball Competition
+
+	
+Unified Partner: commit to attending 2-3 practices in January and play in the Special Olympics Pickleball Competition. Must have prior pickleball playing experience and knowledge of pickleball rules
+
+	
+Assist with set up and clean up 15-30 minutes before and after practice
+
+	
+Assist coaches in running a court or run a court independently if needed with the guidance of a head coach
+
+	
+Gathering balls for each court throughout practice
+
+	
+Be encouraging and cheer on participants while they practice!
+
+	
+Experience is preferred but not required but volunteers must engage in the activity
+
+Volunteer Number Requesting:
+
+	
+Volunteers: 1-5
+
+	
+Coaches: 2-5
+
+	
+Unified Partners: 5-10
+
+Click express interest below to be redirected to our volunteer application.
+
+2027-01-28 | 5:00 PM - 8:00 PM
+
+Location: Mesa, AZ, 85205
+
+Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009filgiMAA",date:"2027-01-28"}]},Sg={title:"City of Flagstaff",note:null,opportunities:[{name:"The Great Pinecone Drop Clean-Up",description:`Ring in the new year with service! Join fellow volunteers in tidying downtown following the Great Pinecone Drop on New Year’s Eve! All necessary supplies and warm drinks will be provided.
 
 2027-01-01 | 9:00 AM - 10:00 AM
 
