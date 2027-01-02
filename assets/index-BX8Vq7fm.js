@@ -89,23 +89,7 @@ Rules:
 5. If no opportunities match well, say so honestly and suggest they check back soon as new opportunities are added daily.`;let kr=[],br=null;async function bg(e,n){var r,a,s,l,u,f;if(!yd())throw new Error("Quest AI isn't configured yet. Add your Gemini API key in src/config/firebaseConfig.js.");br||(br=kg+`
 
 Volunteer opportunities database:
-`+n),kr.push({role:"user",parts:[{text:e}]});const t=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${vg}:generateContent?key=${md}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({system_instruction:{parts:[{text:br}]},contents:kr,generationConfig:{maxOutputTokens:1e3,temperature:.7}})});if(!t.ok){const d=await t.json().catch(()=>({}));throw new Error(((r=d==null?void 0:d.error)==null?void 0:r.message)||`API error ${t.status}`)}const o=((f=(u=(l=(s=(a=(await t.json()).candidates)==null?void 0:a[0])==null?void 0:s.content)==null?void 0:l.parts)==null?void 0:u[0])==null?void 0:f.text)??"";return kr.push({role:"model",parts:[{text:o}]}),o}const Pg={title:"HandsOn Greater Phoenix",note:null,opportunities:[{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
-
-There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
-
-Please Note: Volunteers serving court-ordered volunteer hours must register directly through St. Vincent de Paul and attend a virtual orientation before being scheduled to volunteer.
-
-The minimum age for this volunteer opportunity is 9 with a parent or guardian. All volunteers under the age of 14 must be accompanied by a parent/guardian. Volunteers ages 14 through 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
-
-If you would like to register your child, please email the opportunity coordinator listed below and ask to reserve a guest slot. Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
-
-This project is led by the staff at St. Vincent de Paul. When you sign in at the Main Campus, please mark that you are volunteering with HandsOn Greater Phoenix.
-
-2027-01-01 | 6:30 AM - 9:00 AM
-
-Location: Phoenix, AZ, 85003
-
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Och8fEAB",date:"2027-01-01"},{name:"Farmer&#39;s Market Outreach (Referral)",description:`Farmer's Market outreach. Help with setting up table and tent. Engaging with people and answering questions. Helping people sign up for composting program.
+`+n),kr.push({role:"user",parts:[{text:e}]});const t=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${vg}:generateContent?key=${md}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({system_instruction:{parts:[{text:br}]},contents:kr,generationConfig:{maxOutputTokens:1e3,temperature:.7}})});if(!t.ok){const d=await t.json().catch(()=>({}));throw new Error(((r=d==null?void 0:d.error)==null?void 0:r.message)||`API error ${t.status}`)}const o=((f=(u=(l=(s=(a=(await t.json()).candidates)==null?void 0:a[0])==null?void 0:s.content)==null?void 0:l.parts)==null?void 0:u[0])==null?void 0:f.text)??"";return kr.push({role:"model",parts:[{text:o}]}),o}const Pg={title:"HandsOn Greater Phoenix",note:null,opportunities:[{name:"Farmer&#39;s Market Outreach (Referral)",description:`Farmer's Market outreach. Help with setting up table and tent. Engaging with people and answering questions. Helping people sign up for composting program.
 
 2027-01-02 | 8:30 AM - 1:00 PM
 
@@ -123,7 +107,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Glendale, AZ, 85302
 
-Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000ACDZEWMQ5",date:"2027-01-02"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
+Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000ACDZEWMQ5",date:"2027-01-02"},{name:"From the Ground Up: Volunteer Day at the Ranch (Referral)",description:`Join us for a meaningful day of giving back at Wildcat Ranch Phoenix! This in-person volunteer event is a wonderful opportunity to roll up your sleeves, enjoy the outdoors, and make a direct impact on the ranch and the horses who call it home.
 
 Volunteers will work together on a variety of hands-on projects, including fence repairs, stall cleaning and refreshing, barn organization, and general facility beautification. These improvements help create a safer, more welcoming environment for our horses and the individuals who participate in our therapy programs.
 
@@ -1465,31 +1449,7 @@ Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0C
 
 Location: Phoenix, AZ, 85042
 
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099sRzCMAU",date:"2027-01-20"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
-
-After 4 years of experience specifically teaching this special group of individuals, we know their attention span, we know what arts materials they are able to safely manipulate and how to keep them moving successfully through a 2 hour program. ( While laughing, smiling, and having FUN!) 
-
-As a volunteer in the classroom we sometimes have a student who would benefit from one on one assistance. No arts experience is necessary, just patience, kindness and a smile.
-
-These students have a variety of intellectual, physical and mental disabilities. They sometimes find it hard to fit into a typical public group arts class and therefore need a special program, such as this, which is catered to their special style of learning. You will be AMAZED at what they create! 
-
-We are looking for (5) volunteers MAXIMUM to help us in class. Verifying by phone is mandatory to confirm your enrollment for this class. Please call Tina upon registration at 651-334-3997. Let's meet outside in the parking lot or at the front door 15 minutes early ( I often could use a helping hand carrying materials inside.) Please wait there until we arrive as we are often coming from other classes/locations and timing is a bit flexible within 10-15 minutes. 
-
-The minimum age for this volunteer opportunity is 16 with a parent/guardian. Please let us know if you plan to bring a child under the age of 18.
-
-This is a casual, relaxed atmosphere. Please wear comfortable close-toed shoes, and feel free to wear jeans and a solid black T-shirt so the students know who Heartsy helpers are. (Please no shirts with words on them as they are distracting to this population) 
-
-If you have questions, please call or email Tina Ferguson @ (651) 334-3997 or Tina@beHeARTsy.com
-
-Please note: We are generally not reachable the day of class, during class time or in transit to classes. Questions or comments must be emailed or texted to Tina 24 hours in advance. Pleasr respect our prep time.
-
-Thank you so much for your support! Your assistance in our classes or at 3rd Monday art material preparation day has been absolutely key to our success as a volunteer based NonProfit 501.c3 organization.
-
-2027-01-20 | 6:00 PM - 8:00 PM
-
-Location: Tempe, AZ, 85281
-
-Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009A3GsUMAV",date:"2027-01-20"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
+Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi000099sRzCMAU",date:"2027-01-20"},{name:"Adaptive Basketball - Youth (Referral)",description:`Dates: Wednesdays, December 2, 2026 – March 3, 2027
 
 Location: Jefferson Recreation Center - 120 S Jefferson Ave, Mesa, AZ 85208
 
@@ -1588,7 +1548,31 @@ Please click express interest below to be redirected to our volunteer applicatio
 
 Location: Mesa, AZ, 85204
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqmMAA",date:"2027-01-20"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009fkzqmMAA",date:"2027-01-20"},{name:"HeARTsy (Tempe) Art Class Volunteer - Adaptive Adults (Referral)",description:`During COVID, in 2020, Heartsy started working with adaptive adults with disabilities here in AZ including the Arc of Tempe, Tempe Pathway to Work, Treasure House and city park and recreation groups in Peoria, Surprise, Mesa, and Phoenix.  We love to have FUN so bring your silly side, your best sence of humor and a joke or two if that's your style! EVERYONE IS ACCEPTED HERE! 
+
+After 4 years of experience specifically teaching this special group of individuals, we know their attention span, we know what arts materials they are able to safely manipulate and how to keep them moving successfully through a 2 hour program. ( While laughing, smiling, and having FUN!) 
+
+As a volunteer in the classroom we sometimes have a student who would benefit from one on one assistance. No arts experience is necessary, just patience, kindness and a smile.
+
+These students have a variety of intellectual, physical and mental disabilities. They sometimes find it hard to fit into a typical public group arts class and therefore need a special program, such as this, which is catered to their special style of learning. You will be AMAZED at what they create! 
+
+We are looking for (5) volunteers MAXIMUM to help us in class. Verifying by phone is mandatory to confirm your enrollment for this class. Please call Tina upon registration at 651-334-3997. Let's meet outside in the parking lot or at the front door 15 minutes early ( I often could use a helping hand carrying materials inside.) Please wait there until we arrive as we are often coming from other classes/locations and timing is a bit flexible within 10-15 minutes. 
+
+The minimum age for this volunteer opportunity is 16 with a parent/guardian. Please let us know if you plan to bring a child under the age of 18.
+
+This is a casual, relaxed atmosphere. Please wear comfortable close-toed shoes, and feel free to wear jeans and a solid black T-shirt so the students know who Heartsy helpers are. (Please no shirts with words on them as they are distracting to this population) 
+
+If you have questions, please call or email Tina Ferguson @ (651) 334-3997 or Tina@beHeARTsy.com
+
+Please note: We are generally not reachable the day of class, during class time or in transit to classes. Questions or comments must be emailed or texted to Tina 24 hours in advance. Pleasr respect our prep time.
+
+Thank you so much for your support! Your assistance in our classes or at 3rd Monday art material preparation day has been absolutely key to our success as a volunteer based NonProfit 501.c3 organization.
+
+2027-01-20 | 6:00 PM - 8:00 PM
+
+Location: Tempe, AZ, 85281
+
+Volunteers still needed: 5`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009A3GsUMAV",date:"2027-01-20"},{name:"Morning Kitchen Crew at St. Vincent de Paul",description:`We need your help to prepare and clean up as we create over 4,000 meals in the St. Vincent de Paul kitchen! No kitchen experience necessary.
 
 There will be gloves provided. Please wear closed-toe shoes, mid-thigh length shorts or pants, and sleeved shirts (no tank tops or sleeveless shirts).
 
@@ -1766,21 +1750,7 @@ This project is led by the staff at St. Vincent de Paul. When you sign in, pleas
 
 Location: Phoenix, AZ, 85007
 
-Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OvBxOEAV",date:"2027-01-22"},{name:"Rise and Dine at HomeBase",description:`Start your morning off right by providing a warm, wholesome breakfast for homeless youth and young adults (ages 18-24) at HomeBase Youth Services. Serve up pancakes, bacon, eggs and toast with a smile, while giving the residents energy to start their day off right!
-
-Volunteers must wear closed-toe shoes, and long hair must be pulled back.
-
-The minimum age for this volunteer opportunity is 11 with a parent or guardian. All Volunteers under the age of 16 must be accompanied by a parent/guardian. Volunteers ages 16 and 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project. 
-
-If you would like to register your child, please email the opportunity coordinator listed below and ask to reserve a guest slot. Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
-
-**Please check your Email Junk/Spam folders the week of the event for instructions from the Volunteer Leader.**
-
-2027-01-23 | 8:00 AM - 10:00 AM
-
-Location: Phoenix, AZ, 85014
-
-Volunteers still needed: 0`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2H3WIMQ0",date:"2027-01-23"},{name:"Nature Nurturers at Escalante Community Garden",description:`The Escalante Community Garden is a garden that follows a communal model with healthy growing practices. A portion of the garden’s harvest is given to Tempe Community Action Agency's Food Pantry to supplement emergency food boxes. The garden features a children's area, as well as a desert and herb garden.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000OvBxOEAV",date:"2027-01-22"},{name:"Nature Nurturers at Escalante Community Garden",description:`The Escalante Community Garden is a garden that follows a communal model with healthy growing practices. A portion of the garden’s harvest is given to Tempe Community Action Agency's Food Pantry to supplement emergency food boxes. The garden features a children's area, as well as a desert and herb garden.
 
 Volunteers will help care for the garden. Duties may include weeding, planting, pruning, and harvesting!Please wear closed-toe shoes, and clothes that can get dirty. Bring SPF and water!
 
@@ -1812,7 +1782,21 @@ We're also looking for Day Chairs to help run the event: setup and teardown, sig
 
 Location: Tempe, AZ, 85281
 
-Volunteers still needed: 10`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A7QyYsMQK",date:"2027-01-23"},{name:"Thrift Shop Assistants at Hope&#39;s Closet",description:`Hope's Closet is New Life Center's social enterprise thrift store, open to both the organization's emergency shelter residents and the local community. Join us at Hope's Closet to collect and sort through clothing donations, move items to the sales floor, and organize clothing racks.
+Volunteers still needed: 10`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A7QyYsMQK",date:"2027-01-23"},{name:"Rise and Dine at HomeBase",description:`Start your morning off right by providing a warm, wholesome breakfast for homeless youth and young adults (ages 18-24) at HomeBase Youth Services. Serve up pancakes, bacon, eggs and toast with a smile, while giving the residents energy to start their day off right!
+
+Volunteers must wear closed-toe shoes, and long hair must be pulled back.
+
+The minimum age for this volunteer opportunity is 11 with a parent or guardian. All Volunteers under the age of 16 must be accompanied by a parent/guardian. Volunteers ages 16 and 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project. 
+
+If you would like to register your child, please email the opportunity coordinator listed below and ask to reserve a guest slot. Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
+
+**Please check your Email Junk/Spam folders the week of the event for instructions from the Volunteer Leader.**
+
+2027-01-23 | 8:00 AM - 10:00 AM
+
+Location: Phoenix, AZ, 85014
+
+Volunteers still needed: 0`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2H3WIMQ0",date:"2027-01-23"},{name:"Thrift Shop Assistants at Hope&#39;s Closet",description:`Hope's Closet is New Life Center's social enterprise thrift store, open to both the organization's emergency shelter residents and the local community. Join us at Hope's Closet to collect and sort through clothing donations, move items to the sales floor, and organize clothing racks.
 
 New Life Center's mission is “Helping to eliminate domestic and sexual violence through support services, education, and expertise.” New Life Center provides services to over 1,100 adults and children each year. In addition to a safe place to stay, they provide advocacy, employment services, legal assistance, comprehensive children's services, transportation and outreach services to individual survivors and their families who have experienced domestic violence, sexual abuse, or human trafficking. All proceeds from Hope's Closet go back to our participating families and help to fund shelter operations. 
 
@@ -2640,7 +2624,7 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Phoenix, AZ, 85006
 
-Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000AB1nudMQB",date:"2027-02-06"},{name:"Maggie&#39;s Place Spruce Up",description:`Maggie’s Place provides safe housing and a nurturing community for homeless pregnant women, empowering them to thrive throughout their lifetime.
+Volunteers still needed: 4`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000AB1nudMQB",date:"2027-02-06"},{name:"Maggie&#39;s Place Spruce Up",description:`Maggie’s Place provides safe housing and a nurturing community for homeless pregnant women, empowering them to thrive throughout their lifetime.
 
 Work alongside the moms residing at The Michael House in Glendale to help clean and maintain their home.
 
@@ -3030,7 +3014,69 @@ If you would like to register your child, please email the opportunity coordinat
 
 Location: Surprise, AZ, 85378
 
-Volunteers still needed: 0`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2aHNpMQM",date:"2027-02-12"}]},xg={title:"City of Flagstaff",note:null,opportunities:[{name:"Fix-it Clinic (1/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
+Volunteers still needed: 0`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2aHNpMQM",date:"2027-02-12"},{name:"WM Phoenix Open Concession Volunteers - Multiple Shifts (Referral)",description:`The WM Phoenix Open returns February 8-14, 2027, and they are in need of volunteers — this is your chance to be part of one of the biggest events in golf while supporting Genesis City!
+
+This unique volunteer opportunity is a fun and impactful way to help raise much-needed funds for Genesis City. Volunteers are needed specifically for concessions shifts, and your participation helps us in two major ways.
+
+🎯What You'll Do:
+
+As a Concessions Volunteer, you’ll assist in various concession tents around the TPC Stadium Course during tournament week. You’ll interact with fans in a fun, fast-paced environment — right in the heart of the action. If you're volunteering on behalf of an organization, you'll also earn service hours for your time.
+
+🌟How Genesis City Benefits:
+
+	
+
+	
+Direct Support: When volunteers select Genesis City as their charity of choice during registration, we receive funding for each completed shift.
+
+	
+
+	
+
+	
+Shared Tips: We also earn a percentage of the total tournament tips based on how many shifts our volunteers cover. For example, if Genesis City volunteers fill 15% of all shifts, we receive 15% of the total tips collected.
+
+	
+
+As a thank-you, all volunteers will receive a free ticket to return to the tournament on another day. So if you volunteer on Thursday, you can come back and enjoy the event on Friday, Saturday, or Sunday — for free!
+
+Volunteer shifts are available throughout the week. Don't hesitate in signing up, shifts are filled quickly! Please click express interest below to be redirected to the 2027 volunteer registration page.
+
+	
+HOW TO SIGN UP TRAINING INFO & VIDEO
+
+	
+Volunteer Information Website HERE!
+
+2027-02-13 | 8:00 AM - 3:00 PM
+
+Location: Scottsdale, AZ, 85255
+
+Volunteers still needed: 10`,link:"https://www.handsonphoenix.org/opportunity/a0CUi00009bbemVMAQ",date:"2027-02-13"},{name:"Furry Friends at Forever Loved Pet Sanctuary",description:`Forever Loved's mission is to help overlooked senior dogs in Arizona find their forever homes. Help care for these furry friends while they wait for adoption!
+
+Volunteer duties may include feeding, cleaning, grooming, walking, and socializing with the dogs.
+
+The minimum age for this opportunity is 16. All volunteers aged 16 & 17 attending without a parent/guardian MUST bring a signed Youth Waiver to each project.
+
+Volunteers must show up at 8:30am. No one will be present to let you through the gates if you are more than 5 minutes late.
+
+Please wear closed-toe shoes and long pants that can get dirty! We recommend bringing a water bottle and wearing sunscreen. The sanctuary is located on a private residence. Please park on the street in front of the house without blocking any driveways. Your volunteer leader will meet you out front!
+
+2027-02-13 | 8:30 AM - 10:00 AM
+
+Location: Scottsdale, AZ, 85254
+
+Volunteers still needed: 3`,link:"https://www.handsonphoenix.org/opportunity/a0CUi0000A2ZadcMQC",date:"2027-02-13"},{name:"Community Crafters at HandsOn Greater Phoenix",description:`Bring the family to this fun and engaging volunteer event at the HandsOn Greater Phoenix office in Mesa! Each month, volunteers will be doing crafty projects to benefit our nonprofit partners. Whether it's creating fleece capes for foster kids, making no-sew blankets for Veterans, or decorating canvas bags/bookmarks to supplement our kitted projects for youth, we'll have an activity for you to get creative for a cause!
+
+The minimum age for participation is 6. All Volunteers under the age of 16 must be accompanied by a parent/guardian. Volunteers ages 16 and 17 who aren't attending a project with a parent/guardian MUST bring a Youth Waiver signed by a parent or guardian, to each project.
+
+If you would like to register your child/children, please email the opportunity coordinator listed below and ask to reserve a guest slot(s). Please note, volunteers 13 years or older can create their own HandsOn account and sign up for opportunities directly (activation fee is not applicable for those under the age of 16).
+
+2027-02-13 | 10:00 AM - 11:30 AM
+
+Location: Mesa, AZ, 85204
+
+Volunteers still needed: 18`,link:"https://www.handsonphoenix.org/opportunity/a0Cj200000Ky8FeEAJ",date:"2027-02-13"}]},xg={title:"City of Flagstaff",note:null,opportunities:[{name:"Fix-it Clinic (1/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
 \r
 Lead Volunteers will:\r
 • Use hand tools and small power tools to repair everyday household items such as electronics, bicycles, kitchen appliances, jewelry, clothing, furniture, lamps, and more.\r
@@ -3055,7 +3101,7 @@ Location: Joe C Montoya Community & Senior Center
 Category: Special Event
 
 • Fix-It Clinic Assist - See "Activity Description" (5 spots available)
-• Fix-It Clinic Lead - See "Activity Description" (3 spots available)`,date:"2026-08-22",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Fix-it Clinic (2/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
+• Fix-It Clinic Lead - See "Activity Description" (2 spots available)`,date:"2026-08-22",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Fix-it Clinic (2/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
 \r
 Lead Volunteers will:\r
 • Use hand tools and small power tools to repair everyday household items such as electronics, bicycles, kitchen appliances, jewelry, clothing, furniture, lamps, and more.\r
@@ -3080,7 +3126,7 @@ Location: Joe C Montoya Community & Senior Center
 Category: Special Event
 
 • Fix-It Clinic Assist - See "Activity Description" (5 spots available)
-• Fix-It Clinic Lead - See "Activity Description" (3 spots available)`,date:"2026-11-07",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Fix-it Clinic (3/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
+• Fix-It Clinic Lead - See "Activity Description" (2 spots available)`,date:"2026-11-07",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Fix-it Clinic (3/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
 \r
 Lead Volunteers will:\r
 • Use hand tools and small power tools to repair everyday household items such as electronics, bicycles, kitchen appliances, jewelry, clothing, furniture, lamps, and more.\r
@@ -3105,7 +3151,7 @@ Location: Joe C Montoya Community & Senior Center
 Category: Special Event
 
 • Fix-It Clinic Assist - See "Activity Description" (5 spots available)
-• Fix-It Clinic Lead - See "Activity Description" (3 spots available)`,date:"2027-02-06",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Fix-it Clinic (4/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
+• Fix-It Clinic Lead - See "Activity Description" (2 spots available)`,date:"2027-02-06",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Fix-it Clinic (4/4)",description:`At Fix-it Clinics, we support sustainable consumption and divert waste from landfills by repairing items that would otherwise end up in the trash. Our incredible team of volunteers can help you fix almost anything, including electronics, jewelry, clothing, bicycles, and more! \r
 \r
 Lead Volunteers will:\r
 • Use hand tools and small power tools to repair everyday household items such as electronics, bicycles, kitchen appliances, jewelry, clothing, furniture, lamps, and more.\r
@@ -3130,13 +3176,7 @@ Location: Joe C Montoya Community & Senior Center
 Category: Special Event
 
 • Fix-It Clinic Assist - See "Activity Description" (5 spots available)
-• Fix-It Clinic Lead - See "Activity Description" (3 spots available)`,date:"2027-05-08",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"The Great Pinecone Drop Clean-Up",description:`Ring in the new year with service! Join fellow volunteers in tidying downtown following the Great Pinecone Drop on New Year’s Eve! All necessary supplies and drink tokens to receive a free warm drink from MIX Flagstaff will be provided. Thanks to MIX for helping sponsor our event!
-
-2027-01-01 | 9:00 AM - 10:00 AM
-
-Location: Heritage Square
-
-Category: Community Clean Up`,date:"2027-01-01",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Full Moon Hike",description:`PROSE - Open Space hosts a full moon walk (and sometimes bike ride) on one of our beautiful Open Space properties--a different spot each month. We start about a half-hour before the moon rises, walk on either a loop trail or out-and-back, and watch the full moon rise. Come check out your open spaces, and meet new people! Check each month for specific starting time, meeting place, and what trail we'll walk/ride for that full moon. Wear sturdy shoes, dress for the weather, and bring a red-light flashlight and hiking poles, but we'll have extras! This month, we'll walk the McMillan Mesa Loop Trail, starting at the buffalo statue at Buffalo Park, and hiking counter-clockwise (down toward Jay Lively, cross Forest Ave, join the Sunset Trail toward BASIS school, then onto the McMillan Mesa Loop trail back to Buffalo Park. It is about 3.5 miles with one uphill but mostly flat.
+• Fix-It Clinic Lead - See "Activity Description" (2 spots available)`,date:"2027-05-08",link:"https://volunteer.flagstaffaz.gov/Calendar"},{name:"Full Moon Hike",description:`PROSE - Open Space hosts a full moon walk (and sometimes bike ride) on one of our beautiful Open Space properties--a different spot each month. We start about a half-hour before the moon rises, walk on either a loop trail or out-and-back, and watch the full moon rise. Come check out your open spaces, and meet new people! Check each month for specific starting time, meeting place, and what trail we'll walk/ride for that full moon. Wear sturdy shoes, dress for the weather, and bring a red-light flashlight and hiking poles, but we'll have extras! This month, we'll walk the McMillan Mesa Loop Trail, starting at the buffalo statue at Buffalo Park, and hiking counter-clockwise (down toward Jay Lively, cross Forest Ave, join the Sunset Trail toward BASIS school, then onto the McMillan Mesa Loop trail back to Buffalo Park. It is about 3.5 miles with one uphill but mostly flat.
 
 2027-01-21 | 4:45 PM - 6:45 PM
 
